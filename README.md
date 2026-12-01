@@ -80,12 +80,43 @@ The final output (`Travel_Tide.csv`, 5,998 users) merges the behavioral insights
 - **Improved User Engagement:** Use browsing behavior (clicks, session time) to deliver targeted content and improve the conversion rate, especially for users who browse a lot but rarely book.
 - **Family Travel Packages:** Offer family travel packages to users identified as family travelers based on their seat booking patterns.
 
-## 6. Conclusion
+## 6. Dashboard
+
+The results are shown in an interactive Tableau dashboard:
+**[TravelTide Customer Segmentation](https://public.tableau.com/views/TravelTideCustomerSegmentation_17961547555500/CustomerSegmentation)**
+
+[![TravelTide Customer Segmentation dashboard](https://public.tableau.com/static/images/Tr/TravelTideCustomerSegmentation_17961547555500/CustomerSegmentation/1.png)](https://public.tableau.com/views/TravelTideCustomerSegmentation_17961547555500/CustomerSegmentation)
+
+**What it shows**
+- **Filters:** Home Country and Gender filter every chart on the page.
+- **Key numbers:** 5,998 frequent users, $2,222 average hotel spending per user, 44.0% married, 32.6% with children.
+- **Users by Group:** each group's share of all users.
+- **Avg Hotel Spending by Group:** average total hotel spending per user in each group.
+- **Preferred Perk by Group:** the share of each group whose recommended perk is a given perk (each row adds up to 100%).
+- **Behavior Indices by Group:** the average Browsing, Flight and Hotel index (0 to 1) for each group.
+- **Group Profile:** users, cost per night, average hotel spending, married % and children % per group.
+- **Where Users Live:** a map of users by home city.
+
+**Key results**
+
+| Group | Users | Share | Avg hotel spending | Avg cost per night |
+|---|---|---|---|---|
+| Comfort Seeker | 1,971 | 32.9% | $1,285 | $641 |
+| Frequent Traveler | 1,485 | 24.8% | $1,854 | $519 |
+| Exclusive Discount Lover | 1,124 | 18.7% | $1,624 | $611 |
+| Family Traveler | 902 | 15.0% | $1,942 | $528 |
+| Luxury Traveler | 516 | 8.6% | $7,661 | $1,787 |
+
+- Comfort Seekers are the largest group; Luxury Travelers spend by far the most on hotels.
+- The groups look very similar across gender and home country (USA and Canada), so the segments are driven by booking behavior rather than demographics.
+
+## 7. Conclusion
 
 This SQL script provides a detailed, data-driven approach to understanding user behavior in a travel context. By combining metrics across several dimensions (flights, hotels, and browsing), the model classifies users into distinct groups and identifies behavioral patterns that can be used for marketing, retention, and personalized user experiences.
 
 ## Resources
 
 - [Presentation Slides](https://www.canva.com/design/DAGQAMlsxF8/fxk64LCzDlq4Fh5RV8yg1Q/edit?utm_content=DAGQAMlsxF8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- [Dashboard in Tableau]([https://public.tableau.com/views/BehaviorIndicesClustering/TravilTide?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link](https://public.tableau.com/views/TravelTideCustomerSegmentation_17961547555500/CustomerSegmentation))
+- [Customer Segmentation Dashboard in Tableau](https://public.tableau.com/views/TravelTideCustomerSegmentation_17961547555500/CustomerSegmentation)
+- [Behavior Indices Dashboard in Tableau](https://public.tableau.com/views/BehaviorIndicesClustering/TravilTide)
 - [Video Presentation](https://www.canva.com/design/DAGQAMlsxF8/Nj_mHGCxZKtL4H4MCbmsJg/view?utm_content=DAGQAMlsxF8&utm_campaign=designshare&utm_medium=link&utm_source=recording_view&continue_in_browser=true)
